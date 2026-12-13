@@ -1,0 +1,81 @@
+{
+  "models": [
+    {
+      "slug": "fixture-model-1",
+      "display_name": "Fixture model 1",
+      "context_window": 272000,
+      "max_context_window": 872000,
+      "effective_context_window_percent": 95,
+      "visibility": "list",
+      "synthetic_metadata": {
+        "test": true
+      }
+    },
+    {
+      "slug": "fixture-model-2",
+      "display_name": "Fixture model 2",
+      "context_window": 272000,
+      "max_context_window": 872000,
+      "effective_context_window_percent": 95,
+      "visibility": "list",
+      "synthetic_metadata": {
+        "test": true
+      }
+    },
+    {
+      "slug": "fixture-model-3",
+      "display_name": "Fixture model 3",
+      "context_window": 272000,
+      "max_context_window": 872000,
+      "effective_context_window_percent": 95,
+      "visibility": "list",
+      "synthetic_metadata": {
+        "test": true
+      }
+    },
+    {
+      "slug": "fixture-model-4",
+      "display_name": "Fixture model 4",
+      "context_window": 272000,
+      "max_context_window": 272000,
+      "effective_context_window_percent": 95,
+      "visibility": "hide",
+      "synthetic_metadata": {
+        "test": true
+      }
+    },
+    {
+      "slug": "fixture-model-5",
+      "display_name": "Fixture model 5",
+      "context_window": 272000,
+      "max_context_window": 872000,
+      "effective_context_window_percent": 95,
+      "visibility": "list",
+      "synthetic_metadata": {
+        "test": true
+      }
+    },
+    {
+      "slug": "fixture-model-6",
+      "display_name": "Fixture model 6",
+      "context_window": 272000,
+      "max_context_window": 872000,
+      "effective_context_window_percent": 95,
+      "visibility": "list",
+      "synthetic_metadata": {
+        "test": true
+      }
+    },
+    {
+      "slug": "fixture-model-7",
+      "display_name": "Fixture model 7",
+      "context_window": 272000,
+      "max_context_window": 872000,
+      "effective_context_window_percent": 95,
+      "visibility": "list",
+      "synthetic_metadata": {
+        "test": true
+      }
+    }
+  ]
+}
